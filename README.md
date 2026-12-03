@@ -23,5 +23,4 @@
 - Excel & Word Automation
 
 ## 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn URL]
-- Portfolio: [Add your website URL]
+- LinkedIn: www.linkedin.com/in/anh-nguyen-9543a6426
