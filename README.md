@@ -113,20 +113,12 @@ Description of your first project.
 
 **Tech:** React, Node.js, MongoDB
 
-[View Project](https://github.com/YOUR_USERNAME)
+[View Project](https://github.com/CineNguyen/AI_VIDEO_USER_INTERFACE)
 
 </td>
 <td width="50%">
 
-### Project Two
 
-Description of your second project.
-
-**Tech:** Python, FastAPI, PostgreSQL
-
-[View Project](https://github.com/YOUR_USERNAME)
-
-</td>
 </tr>
 </table>
 
