@@ -20,7 +20,7 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name: YOUR_NAME
+name: Cirist Nguyen
 role: Software Developer
 location: Vietnam 🇻🇳
 currently_learning: Full Stack Development
