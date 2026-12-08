@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=WELLCOM CIRIST IN HERE&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=WELLCOM_CIRIST_IN_HERE&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B;I'm+Cirist;Full+Stack+Developer;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
 
